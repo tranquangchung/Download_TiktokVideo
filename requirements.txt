@@ -1,0 +1,6 @@
+deno
+fastapi
+requests
+uvicorn
+websockets
+yt-dlp[default,curl-cffi]

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.deploy/
+.tools/
+.wrangler/
+data/
+.env*
+.dev.vars*
